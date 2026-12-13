@@ -1,5 +1,7 @@
 # Student STEM Lab
 
+[![Python tests](https://github.com/Adwait18-cyber/adwaitmankeshwar48/actions/workflows/tests.yml/badge.svg)](https://github.com/Adwait18-cyber/adwaitmankeshwar48/actions/workflows/tests.yml)
+
 A beginner-friendly Python project for exploring **Class 11–12 mathematics and physics** through small, testable programs.
 
 This repository is intended as a learning workspace: read the code, run the examples, check the tests, and extend the tools as you study. It is not a substitute for textbook derivations or teacher guidance.
